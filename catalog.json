@@ -5,12 +5,75 @@
       "id": "redis",
       "title": "Build your own Redis",
       "blurb": "Build Stash, a key-value server in the style of Redis, from an empty main function to threads, async and a log that survives a crash. You learn Rust as you need it.",
+      "showcase": {
+        "cover": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 240\">\n<defs><radialGradient id=\"light\" cx=\"50%\" cy=\"40%\" r=\"60%\">\n<stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\".2\"/>\n<stop offset=\"1\" stop-color=\"#fff\" stop-opacity=\"0\"/>\n</radialGradient></defs>\n<rect width=\"240\" height=\"240\" fill=\"#a3432f\"/>\n<rect width=\"240\" height=\"240\" fill=\"url(#light)\"/>\n<g stroke=\"#2a2017\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n<path d=\"M120,85.5L228.3,148L120,210.5L11.7,148Z\" fill=\"#b05d4c\" stroke=\"none\"/>\n<path d=\"M11.7,158L120,220.5L120,210.5L11.7,148Z\" fill=\"#823626\" stroke=\"none\"/>\n<path d=\"M228.3,158L120,220.5L120,210.5L228.3,148Z\" fill=\"#682b1e\" stroke=\"none\"/>\n<path d=\"M125.4,111.1L199,153.6L160.1,176.1L86.4,133.6Z\" fill=\"#6f2e20\" stroke=\"none\"/>\n<path d=\"M115.7,28L189.3,70.5L150.3,93L76.7,50.5Z\" fill=\"#f4ecdc\" stroke-width=\"2.2\"/>\n<path d=\"M76.7,130.5L150.3,173L150.3,93L76.7,50.5Z\" fill=\"#dccdb0\" stroke-width=\"2.2\"/>\n<path d=\"M189.3,150.5L150.3,173L150.3,93L189.3,70.5Z\" fill=\"#bba98a\" stroke-width=\"2.2\"/>\n<path d=\"M115.7,19.3L193.6,64.3L150.3,89.3L72.4,44.3Z\" fill=\"#f4ecdc\" stroke-width=\"2.2\"/>\n<path d=\"M72.4,50.5L150.3,95.5L150.3,89.3L72.4,44.3Z\" fill=\"#dccdb0\" stroke-width=\"2.2\"/>\n<path d=\"M193.6,70.5L150.3,95.5L150.3,89.3L193.6,64.3Z\" fill=\"#bba98a\" stroke-width=\"2.2\"/>\n<path d=\"M79.9,126.1L100.5,138L100.5,117L79.9,105.1Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M85.9,116.6L94.6,121.6L94.6,117.1L85.9,112.1Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"90.2\" cy=\"124.1\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M79.9,102.1L100.5,114L100.5,93L79.9,81.1Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M85.9,92.6L94.6,97.6L94.6,93.1L85.9,88.1Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"90.2\" cy=\"100.1\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M79.9,78.1L100.5,90L100.5,69L79.9,57.1Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M85.9,68.6L94.6,73.6L94.6,69.1L85.9,64.1Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"90.2\" cy=\"76.1\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M103.1,139.5L123.9,151.5L123.9,130.5L103.1,118.5Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M109.2,130L117.8,135L117.8,130.5L109.2,125.5Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"113.5\" cy=\"137.5\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M103.1,115.5L123.9,127.5L123.9,106.5L103.1,94.5Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M109.2,106L117.8,111L117.8,106.5L109.2,101.5Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"113.5\" cy=\"113.5\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M103.1,91.5L123.9,103.5L123.9,82.5L103.1,70.5Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M109.2,82L117.8,87L117.8,82.5L109.2,77.5Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"113.5\" cy=\"89.5\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M126.5,153L147.1,164.9L147.1,143.9L126.5,132Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M132.4,143.4L141.1,148.4L141.1,143.9L132.4,138.9Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"136.8\" cy=\"151\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M126.5,129L147.1,140.9L147.1,119.9L126.5,108Z\" fill=\"#cebfa4\" stroke-width=\"1.5\"/>\n<path d=\"M132.4,119.4L141.1,124.4L141.1,119.9L132.4,114.9Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"136.8\" cy=\"127\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n<path d=\"M126.5,105L147.1,116.9L147.1,95.9L126.5,84Z\" fill=\"#3b2d20\" stroke-width=\"1.5\"/>\n<path d=\"M127.4,86L146.2,96.9L117,113.8L98.1,102.9Z\" fill=\"#3b2d20\" stroke-width=\"2.2\"/>\n<path d=\"M125.6,86.5L141.4,95.6L140.1,96.4L124.3,87.3Z\" fill=\"#f4ecdc\" stroke-width=\"1.5\"/>\n<path d=\"M124.3,107L140.1,116.1L140.1,96.4L124.3,87.3Z\" fill=\"#dccdb0\" stroke-width=\"1.5\"/>\n<path d=\"M141.4,115.4L140.1,116.1L140.1,96.4L141.4,95.6Z\" fill=\"#bba98a\" stroke-width=\"1.5\"/>\n<path d=\"M120.2,89.6L136,98.8L134.7,99.5L118.9,90.4Z\" fill=\"#f4ecdc\" stroke-width=\"1.5\"/>\n<path d=\"M118.9,110.1L134.7,119.3L134.7,99.5L118.9,90.4Z\" fill=\"#dccdb0\" stroke-width=\"1.5\"/>\n<path d=\"M136,118.5L134.7,119.3L134.7,99.5L136,98.8Z\" fill=\"#bba98a\" stroke-width=\"1.5\"/>\n<path d=\"M108.3,96.5L124.1,105.6L122.8,106.4L107,97.3Z\" fill=\"#f4ecdc\" stroke-width=\"1.5\"/>\n<path d=\"M107,117L122.8,126.1L122.8,106.4L107,97.3Z\" fill=\"#dccdb0\" stroke-width=\"1.5\"/>\n<path d=\"M124.1,125.4L122.8,126.1L122.8,106.4L124.1,105.6Z\" fill=\"#bba98a\" stroke-width=\"1.5\"/>\n<path d=\"M103.5,99.3L119.4,108.4L118.1,109.1L102.2,100Z\" fill=\"#f4ecdc\" stroke-width=\"1.5\"/>\n<path d=\"M102.2,119.8L118.1,128.9L118.1,109.1L102.2,100Z\" fill=\"#dccdb0\" stroke-width=\"1.5\"/>\n<path d=\"M119.4,128.1L118.1,128.9L118.1,109.1L119.4,108.4Z\" fill=\"#bba98a\" stroke-width=\"1.5\"/>\n<path d=\"M115,80.4L130,89L128.4,89.9L113.5,81.3Z\" fill=\"#f8d97f\" stroke-width=\"1.5\"/>\n<path d=\"M113.5,113.8L128.4,122.4L128.4,89.9L113.5,81.3Z\" fill=\"#e8bb4f\" stroke-width=\"1.5\"/>\n<path d=\"M130,121.5L128.4,122.4L128.4,89.9L130,89Z\" fill=\"#c4932c\" stroke-width=\"1.5\"/>\n<path d=\"M115.7,76.3L121.7,79.8L120.2,80.6L114.2,77.1Z\" fill=\"#f8d97f\" stroke-width=\"1.5\"/>\n<path d=\"M114.2,81.6L120.2,85.1L120.2,80.6L114.2,77.1Z\" fill=\"#e8bb4f\" stroke-width=\"1.5\"/>\n<path d=\"M121.7,84.3L120.2,85.1L120.2,80.6L121.7,79.8Z\" fill=\"#c4932c\" stroke-width=\"1.5\"/>\n<path d=\"M116.3,89.6L125.2,94.8\" fill=\"none\" stroke-width=\"1.5\"/>\n<path d=\"M116.3,95.1L122.6,98.8\" fill=\"none\" stroke-width=\"1.5\"/>\n<path d=\"M98.1,121.6L117,132.5L117,113.8L98.1,102.9Z\" fill=\"#dccdb0\" stroke-width=\"2.2\"/>\n<path d=\"M146.2,115.6L117,132.5L117,113.8L146.2,96.9Z\" fill=\"#bba98a\" stroke-width=\"2.2\"/>\n<path d=\"M103.2,115.3L111.9,120.3L111.9,115.8L103.2,110.8Z\" fill=\"#f4ecdc\" stroke-width=\"1.2\"/>\n<circle cx=\"107.6\" cy=\"119.6\" r=\"2.3\" fill=\"#2a2017\" stroke=\"none\"/>\n</g>\n</svg>\n",
+        "about": [
+          "Redis is a small, fast server that keeps keys and their values in memory, so other programs can store something and find it again a moment later. In this series you write one of your own, called Stash.",
+          "You need no Rust to begin, and no other programming language either. The first part starts from an empty program and ends with a store you can type commands into. The parts after it are being written."
+        ],
+        "learn": [
+          "Values, names and functions",
+          "Text: `String` and `&str`",
+          "Loops, and a `match` for every case",
+          "Ownership, and lending with `&` and `&mut`",
+          "Types and modules of your own",
+          "Maps, and `Option` for a key that may be missing"
+        ],
+        "parts": [
+          {
+            "title": "The store",
+            "blurb": "A place to keep keys and values, and a prompt to talk to it.",
+            "written": true
+          },
+          {
+            "title": "The wire protocol",
+            "blurb": "Speak the language every Redis client speaks.",
+            "written": false
+          },
+          {
+            "title": "The server",
+            "blurb": "Open a port, and serve many clients at once with threads.",
+            "written": false
+          },
+          {
+            "title": "More than strings",
+            "blurb": "Lists, sets, sorted sets, keys that expire, and messages between clients.",
+            "written": false
+          },
+          {
+            "title": "Surviving a crash",
+            "blurb": "Write every change to disk, and come back after the power goes.",
+            "written": false
+          },
+          {
+            "title": "Async from the inside",
+            "blurb": "Build a small async runtime of your own, then meet Tokio.",
+            "written": false
+          },
+          {
+            "title": "Under the bonnet",
+            "blurb": "Your own hash map, unsafe code, and a race against real Redis.",
+            "written": false
+          },
+          {
+            "title": "Code that writes code",
+            "blurb": "Macros, and crates of your own carved out of Stash.",
+            "written": false
+          },
+          {
+            "title": "Further out",
+            "blurb": "Stash in the browser, a command line client, and a scripting language.",
+            "written": false
+          }
+        ],
+        "trailer": null
+      },
       "status": "available",
       "project": "stash",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "steps": 13,
-      "size": 388947,
-      "url": "https://github.com/JohannesCleve/pip-series/releases/download/redis-0.1.0/redis-0.1.0.pip.json"
+      "size": 395856,
+      "url": "https://github.com/JohannesCleve/pip-series/releases/download/redis-0.1.1/redis-0.1.1.pip.json"
     }
   ]
 }
