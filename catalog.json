@@ -91,7 +91,10 @@
         "learn": [],
         "parts": [],
         "trailer": null,
-        "tags": []
+        "tags": [
+          "Framework",
+          "Data"
+        ]
       },
       "status": "soon"
     },
