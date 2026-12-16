@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "series": [
+    {
+      "id": "redis",
+      "title": "Build your own Redis",
+      "blurb": "Build Stash, a key-value server in the style of Redis, from an empty main function to threads, async and a log that survives a crash. You learn Rust as you need it.",
+      "status": "available",
+      "project": "stash",
+      "version": "0.1.0",
+      "steps": 13,
+      "size": 388947,
+      "url": "https://github.com/JohannesCleve/pip-series/releases/download/redis-0.1.0/redis-0.1.0.pip.json"
+    }
+  ]
+}
