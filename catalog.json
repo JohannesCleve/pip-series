@@ -66,14 +66,20 @@
             "written": false
           }
         ],
-        "trailer": null
+        "trailer": null,
+        "tags": [
+          "Project",
+          "Beginner",
+          "Networking",
+          "Async"
+        ]
       },
       "status": "available",
       "project": "stash",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "steps": 13,
-      "size": 395856,
-      "url": "https://github.com/JohannesCleve/pip-series/releases/download/redis-0.1.1/redis-0.1.1.pip.json"
+      "size": 395950,
+      "url": "https://github.com/JohannesCleve/pip-series/releases/download/redis-0.1.2/redis-0.1.2.pip.json"
     },
     {
       "id": "serde",
@@ -84,7 +90,8 @@
         "about": [],
         "learn": [],
         "parts": [],
-        "trailer": null
+        "trailer": null,
+        "tags": []
       },
       "status": "soon"
     },
@@ -97,7 +104,8 @@
         "about": [],
         "learn": [],
         "parts": [],
-        "trailer": null
+        "trailer": null,
+        "tags": []
       },
       "status": "soon"
     }
