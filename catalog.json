@@ -116,5 +116,10 @@
       },
       "status": "soon"
     }
-  ]
+  ],
+  "howItWorks": {
+    "version": "0.1.0",
+    "size": 49224,
+    "url": "https://github.com/JohannesCleve/pip-series/releases/download/how-it-works-0.1.0/how-it-works-0.1.0.pip.json"
+  }
 }
